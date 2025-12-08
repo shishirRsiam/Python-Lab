@@ -1,0 +1,27 @@
+08-12-2025 01:48:15   41  cd Python-Lab/
+08-12-2025 01:48:19   42  code .
+08-12-2025 01:49:02   29  python train_model.py 
+08-12-2025 02:09:05   29  python train_model.py 
+08-12-2025 02:09:20   30  pyinstaller --onefile --noconsole chrome_explorer.py
+08-12-2025 02:35:06   29  python train_model.py 
+08-12-2025 02:35:06   29  python train_model.py 
+08-12-2025 02:55:24   29  python train_model.py 
+08-12-2025 10:40:42   29  python train_model.py 
+08-12-2025 10:42:01   29  python train_model.py 
+08-12-2025 10:43:23   30  pyinstaller --onefile --noconsole --version-file=version_info.txt chrome_explorer.py
+08-12-2025 10:43:45   31  pyinstaller --onefile --noconsole --version-file=version_info.txt chrome_explorer.py
+08-12-2025 11:01:51   35  cd ..
+08-12-2025 14:25:03   29  python train_model.py 
+08-12-2025 14:25:05   29  python train_model.py 
+08-12-2025 16:30:38   58  cd ..
+08-12-2025 17:14:57   29  python train_model.py 
+08-12-2025 17:14:58   29  python train_model.py 
+08-12-2025 18:23:53   29  python train_model.py 
+08-12-2025 18:24:10   30  pip install psutil pandas
+08-12-2025 18:24:49   29  python train_model.py 
+08-12-2025 18:26:25   31  python NUM.py 
+08-12-2025 18:28:25   32  python NUM.py 
+08-12-2025 18:29:02   33  [A
+08-12-2025 18:29:06   34  python NUM.py 
+08-12-2025 18:29:11   35  python NUM.py 
+08-12-2025 18:34:35   36  python NUM.py 
